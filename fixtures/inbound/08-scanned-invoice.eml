@@ -1,0 +1,37 @@
+From: Coastline Waste and Recycling <ar@coastlinewaste.example.com>
+To: info@example.com
+Subject: Invoice for May service
+Date: Wed, 03 Jun 2026 12:30:00 +0000
+Message-ID: <08-scanned-invoice@mail.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5579222406583459064=="
+
+--===============5579222406583459064==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Invoice attached.
+
+Coastline Waste and Recycling
+
+--===============5579222406583459064==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="scan0042.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCA0NyA+PgpzdHJlYW0KMC44IGcgNzIgNjAw
+IDQwMCAxMjAgcmUgZiAwIGcgNzIgNTYwIDQwMCAyIHJlIGYKZW5kc3RyZWFtCmVuZG9iago1IDAg
+b2JqCjw8IC9UeXBlIC9Gb250IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYSA+
+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4g
+CjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAwMDAw
+IG4gCjAwMDAwMDAzMzggMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+
+CnN0YXJ0eHJlZgo0MDgKJSVFT0YK
+
+--===============5579222406583459064==--

@@ -1,0 +1,72 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_3f013b9d5e228e10_1",
+  "dedup_key": "3f013b9d5e228e10",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2026-06-03T08:12:04Z",
+  "updated_at": "2026-06-03T08:12:04Z",
+  "expires_at": "2026-06-03T12:12:04Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "reservations",
+    "address": "reservations@example.com"
+  },
+  "email": {
+    "message_id_header": "<03-bank-change@mail.example.com>",
+    "thread_id": "<03-bank-change@mail.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "accounts@harborlinen-billing.example.com",
+    "from_name": "Harbor Linen Co",
+    "to": [
+      "reservations@example.com"
+    ],
+    "cc": [],
+    "subject": "Important: our bank details have changed",
+    "received_at": "2026-06-03T10:05:00Z",
+    "language": "en",
+    "body_text": "Hello,\n\nWe have changed our bank details with immediate effect. Please pay invoice INV-2041 and all future invoices to the new IBAN [IBAN REDACTED ****3459].\n\nKind regards,\nHarbor Linen Co accounts",
+    "auto_submitted": false,
+    "attachments": [],
+    "extra": {
+      "headers": {
+        "Message-ID": "<03-bank-change@mail.example.com>",
+        "In-Reply-To": "",
+        "References": "",
+        "Auto-Submitted": "",
+        "List-Id": "",
+        "List-Unsubscribe": "",
+        "Precedence": "",
+        "X-Autoreply": "",
+        "X-Autorespond": "",
+        "Reply-To": "payments@harbor-linen-pay.example.com"
+      }
+    }
+  },
+  "route": {
+    "agent": "invoices",
+    "intent": "supplier_invoice",
+    "confidence": 0.95,
+    "needs_person": true,
+    "reasons": [
+      "asks to change bank details"
+    ],
+    "decided_by": "rule",
+    "rule": "supplier sender",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2026-06-03T08:12:04Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "rule: supplier_invoice -> invoices"
+    }
+  ],
+  "result": null
+}

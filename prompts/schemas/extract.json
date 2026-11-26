@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "supplier_name": {"type": ["string", "null"], "maxLength": 200},
+    "supplier_tax_id": {"type": ["string", "null"], "maxLength": 60},
+    "invoice_number": {"type": ["string", "null"], "maxLength": 80},
+    "invoice_date": {"type": ["string", "null"], "maxLength": 10},
+    "due_date": {"type": ["string", "null"], "maxLength": 10},
+    "total": {"type": ["number", "null"]},
+    "currency": {"type": ["string", "null"], "maxLength": 3},
+    "po_ref": {"type": ["string", "null"], "maxLength": 60},
+    "doc_type": {"type": "string", "enum": ["invoice", "credit_note", "statement", "reminder"]},
+    "bank_details_present": {"type": "boolean"},
+    "bank_change_language": {"type": "boolean"},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+  },
+  "required": ["doc_type", "confidence"],
+  "additionalProperties": false
+}

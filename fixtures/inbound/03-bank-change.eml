@@ -1,0 +1,17 @@
+From: Harbor Linen Co <accounts@harborlinen-billing.example.com>
+To: reservations@example.com
+Subject: Important: our bank details have changed
+Date: Wed, 03 Jun 2026 10:05:00 +0000
+Message-ID: <03-bank-change@mail.example.com>
+Reply-To: payments@harbor-linen-pay.example.com
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+We have changed our bank details with immediate effect. Please pay invoice IN=
+V-2041 and all future invoices to the new IBAN GB94 BARC 2020 1530 0934 59.
+
+Kind regards,
+Harbor Linen Co accounts

@@ -1,0 +1,78 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_03854c11a00b4dba_1",
+  "dedup_key": "03854c11a00b4dba",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2026-06-03T08:12:04Z",
+  "updated_at": "2026-06-03T08:12:04Z",
+  "expires_at": "2026-06-03T12:12:04Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "info",
+    "address": "info@example.com"
+  },
+  "email": {
+    "message_id_header": "<05-elevator-einvoice@mail.example.com>",
+    "thread_id": "<05-elevator-einvoice@mail.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "invoices@northsideelevator.example.com",
+    "from_name": "Northside Elevator Service",
+    "to": [
+      "info@example.com"
+    ],
+    "cc": [],
+    "subject": "Invoice INV-2026-0412 (PO NE-3321)",
+    "received_at": "2026-06-03T11:00:00Z",
+    "language": "en",
+    "body_text": "Hello,\n\nOur e-invoice for the quarterly elevator service is attached (PO NE-3321).\n\nNorthside Elevator Service",
+    "auto_submitted": false,
+    "attachments": [
+      {
+        "filename": "INV-2026-0412.xml",
+        "content_type": "application/xml",
+        "size_bytes": 1069,
+        "sha256": "d89934f6c6ad4ff8f0b053a05355b7927f7ce34133e62d5b3c72c6f972bd0e57",
+        "path": "attachments/03854c11a00b4dba/INV-2026-0412.xml"
+      }
+    ],
+    "extra": {
+      "headers": {
+        "Message-ID": "<05-elevator-einvoice@mail.example.com>",
+        "In-Reply-To": "",
+        "References": "",
+        "Auto-Submitted": "",
+        "List-Id": "",
+        "List-Unsubscribe": "",
+        "Precedence": "",
+        "X-Autoreply": "",
+        "X-Autorespond": "",
+        "Reply-To": ""
+      }
+    }
+  },
+  "route": {
+    "agent": "invoices",
+    "intent": "supplier_invoice",
+    "confidence": 0.95,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "rule",
+    "rule": "supplier sender",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2026-06-03T08:12:04Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "rule: supplier_invoice -> invoices"
+    }
+  ],
+  "result": null
+}

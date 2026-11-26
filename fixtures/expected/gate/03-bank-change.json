@@ -1,0 +1,7 @@
+{
+  "is_mine": true,
+  "intent": "supplier_invoice",
+  "confidence": 0.9,
+  "needs_person": true,
+  "reasons": ["the email asks us to pay a supplier's bills into new bank details"]
+}

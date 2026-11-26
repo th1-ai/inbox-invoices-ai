@@ -1,0 +1,41 @@
+From: Apex Pool Services <ar@apexpool.example.com>
+To: reservations@example.com
+Subject: Invoice AP-1002
+Date: Wed, 03 Jun 2026 12:00:00 +0000
+Message-ID: <07-unknown-supplier@mail.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5599018753051530523=="
+
+--===============5599018753051530523==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi,
+
+Invoice AP-1002 for May pool service attached.
+
+Apex Pool Services
+
+--===============5599018753051530523==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="AP-1002.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCAyODcgPj4Kc3RyZWFtCkJUCi9GMSAxMSBU
+ZgoxNCBUTAo3MiA3NDAgVGQKKEFwZXggUG9vbCBTZXJ2aWNlcykgVGogVCoKKElOVk9JQ0UpIFRq
+IFQqCigpIFRqIFQqCihJbnZvaWNlIG51bWJlcjogQVAtMTAwMikgVGogVCoKKEludm9pY2UgZGF0
+ZTogMjAyNi0wNi0wMikgVGogVCoKKER1ZSBkYXRlOiAyMDI2LTA2LTI1KSBUaiBUKgooUG9vbCBj
+aGVtaWNhbHMgYW5kIHdlZWtseSBzZXJ2aWNlLCBNYXkpIFRqIFQqCigpIFRqIFQqCihUb3RhbCBk
+dWU6ICQ4NjAuMDApIFRqIFQqCihUYXggSUQ6IDY3LTg5MDEyMzQpIFRqIFQqCkVUCmVuZHN0cmVh
+bQplbmRvYmoKNSAwIG9iago8PCAvVHlwZSAvRm9udCAvU3VidHlwZSAvVHlwZTEgL0Jhc2VGb250
+IC9IZWx2ZXRpY2EgPj4KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAw
+MDAwOSAwMDAwMCBuIAowMDAwMDAwMDU4IDAwMDAwIG4gCjAwMDAwMDAxMTUgMDAwMDAgbiAKMDAw
+MDAwMDI0MSAwMDAwMCBuIAowMDAwMDAwNTc5IDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgNiAv
+Um9vdCAxIDAgUiA+PgpzdGFydHhyZWYKNjQ5CiUlRU9GCg==
+
+--===============5599018753051530523==--

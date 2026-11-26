@@ -1,0 +1,41 @@
+From: Summit Produce Wholesale <billing@summitproduce.example.com>
+To: info@example.com
+Subject: Credit note CN-5520
+Date: Wed, 03 Jun 2026 14:00:00 +0000
+Message-ID: <11-produce-credit-note@mail.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1450289492634894118=="
+
+--===============1450289492634894118==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Credit note CN-5520 for the short delivery is attached.
+
+Summit Produce
+
+--===============1450289492634894118==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="CN-5520.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCAyNjQgPj4Kc3RyZWFtCkJUCi9GMSAxMSBU
+ZgoxNCBUTAo3MiA3NDAgVGQKKFN1bW1pdCBQcm9kdWNlIFdob2xlc2FsZSkgVGogVCoKKENSRURJ
+VCBOT1RFKSBUaiBUKgooKSBUaiBUKgooQ3JlZGl0IG5vdGUgbnVtYmVyOiBDTi01NTIwKSBUaiBU
+KgooQ3JlZGl0IG5vdGUgZGF0ZTogMjAyNi0wNi0wMikgVGogVCoKKFJlZmVyZW5jZTogaW52b2lj
+ZSBTUC03NzEwMiBcKHNob3J0IGRlbGl2ZXJ5XCkpIFRqIFQqCigpIFRqIFQqCihUb3RhbCBjcmVk
+aXQ6IFwoJDE0Mi4wMFwpKSBUaiBUKgpFVAplbmRzdHJlYW0KZW5kb2JqCjUgMCBvYmoKPDwgL1R5
+cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iagp4
+cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1
+OCAwMDAwMCBuIAowMDAwMDAwMTE1IDAwMDAwIG4gCjAwMDAwMDAyNDEgMDAwMDAgbiAKMDAwMDAw
+MDU1NiAwMDAwMCBuIAp0cmFpbGVyCjw8IC9TaXplIDYgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVm
+CjYyNgolJUVPRgo=
+
+--===============1450289492634894118==--

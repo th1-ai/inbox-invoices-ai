@@ -1,0 +1,7 @@
+{
+  "is_mine": false,
+  "intent": "other",
+  "confidence": 0.97,
+  "needs_person": false,
+  "reasons": ["a guest asks for a room rate"]
+}

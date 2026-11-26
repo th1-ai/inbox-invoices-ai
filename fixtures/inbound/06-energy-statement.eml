@@ -1,0 +1,44 @@
+From: BlueGrid Energy <accounts@bluegridenergy.example.com>
+To: reservations@example.com
+Subject: Statement of account, May 2026
+Date: Wed, 03 Jun 2026 11:20:00 +0000
+Message-ID: <06-energy-statement@mail.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2700666782779883913=="
+
+--===============2700666782779883913==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Your statement of account for May is attached.
+
+BlueGrid Energy accounts
+
+--===============2700666782779883913==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="statement-2026-05.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCA0MjcgPj4Kc3RyZWFtCkJUCi9GMSAxMSBU
+ZgoxNCBUTAo3MiA3NDAgVGQKKEJsdWVHcmlkIEVuZXJneSkgVGogVCoKKFNUQVRFTUVOVCBPRiBB
+Q0NPVU5UKSBUaiBUKgooKSBUaiBUKgooU3RhdGVtZW50IG51bWJlcjogU1QtMjAyNi0wNSkgVGog
+VCoKKFN0YXRlbWVudCBkYXRlOiAyMDI2LTA1LTMxKSBUaiBUKgooKSBUaiBUKgooT3BlbmluZyBi
+YWxhbmNlICAgICAgICAgICAgICAgICAgICAgJDAuMDApIFRqIFQqCihJbnZvaWNlIEJHLTIwMjYw
+NDE0ICAgICAgICAgICAgICAgICQ4LDk1MC4xNCkgVGogVCoKKFBheW1lbnQgcmVjZWl2ZWQgICAg
+ICAgICAgICAgICAgICAgLSQ4LDk1MC4xNCkgVGogVCoKKEludm9pY2UgQkctMjAyNjA1MTQgICAg
+ICAgICAgICAgICAkOSw0MTguNzIpIFRqIFQqCigpIFRqIFQqCihDbG9zaW5nIGJhbGFuY2U6ICQ5
+LDQxOC43MikgVGogVCoKRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8IC9UeXBlIC9Gb250
+IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYSA+PgplbmRvYmoKeHJlZgowIDYK
+MDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTggMDAwMDAg
+biAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAwMDAwIG4gCjAwMDAwMDA3MTkgMDAw
+MDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+CnN0YXJ0eHJlZgo3ODkKJSVF
+T0YK
+
+--===============2700666782779883913==--

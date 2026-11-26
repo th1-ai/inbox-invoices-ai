@@ -1,0 +1,8 @@
+{
+  "at": "2026-06-03T08:00:00Z",
+  "pass_id": "sample-pass-1",
+  "mailboxes": [
+    "reservations",
+    "info"
+  ]
+}

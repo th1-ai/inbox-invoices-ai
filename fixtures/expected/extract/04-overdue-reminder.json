@@ -1,0 +1,14 @@
+{
+  "supplier_name": "Summit Produce Wholesale",
+  "supplier_tax_id": null,
+  "invoice_number": "SP-77310",
+  "invoice_date": "2026-05-12",
+  "due_date": "2026-06-02",
+  "total": 2318.40,
+  "currency": "USD",
+  "po_ref": null,
+  "doc_type": "reminder",
+  "bank_details_present": false,
+  "bank_change_language": false,
+  "confidence": 0.93
+}

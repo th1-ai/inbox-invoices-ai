@@ -1,0 +1,6 @@
+supplier,email,email_domain,tax_id,department,gl_code,approver_email,iban_last4
+Harbor Linen Co,billing@harborlinen.example.com,harborlinen.example.com,12-3456789,Housekeeping,6210,housekeeping@example.com,5432
+Summit Produce Wholesale,billing@summitproduce.example.com,summitproduce.example.com,23-4567890,Food and Beverage,5110,chef@example.com,7781
+BlueGrid Energy,accounts@bluegridenergy.example.com,bluegridenergy.example.com,34-5678901,Utilities,6410,engineering@example.com,5590
+Northside Elevator Service,invoices@northsideelevator.example.com,northsideelevator.example.com,45-6789012,Maintenance,6310,engineering@example.com,5679
+Coastline Waste and Recycling,ar@coastlinewaste.example.com,coastlinewaste.example.com,56-7890123,Facilities,6420,facilities@example.com,3318

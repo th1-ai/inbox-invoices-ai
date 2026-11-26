@@ -1,0 +1,41 @@
+From: BlueGrid Energy <accounts@bluegridenergy.example.com>
+To: reservations@example.com
+Subject: Invoice BG-20260514 - due June 5
+Date: Wed, 03 Jun 2026 14:30:00 +0000
+Message-ID: <12-electricity-due-soon@mail.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8195750985402639354=="
+
+--===============8195750985402639354==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Your electricity invoice BG-20260514 is attached.
+
+BlueGrid Energy
+
+--===============8195750985402639354==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="BG-20260514.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCAzMDcgPj4Kc3RyZWFtCkJUCi9GMSAxMSBU
+ZgoxNCBUTAo3MiA3NDAgVGQKKEJsdWVHcmlkIEVuZXJneSkgVGogVCoKKElOVk9JQ0UpIFRqIFQq
+CigpIFRqIFQqCihJbnZvaWNlIG51bWJlcjogQkctMjAyNjA1MTQpIFRqIFQqCihJbnZvaWNlIGRh
+dGU6IDIwMjYtMDUtMjApIFRqIFQqCihEdWUgZGF0ZTogMjAyNi0wNi0wNSkgVGogVCoKKEVsZWN0
+cmljaXR5LCBBcHJpbCAyMCB0byBNYXkgMTkpIFRqIFQqCigpIFRqIFQqCihUb3RhbCBkdWU6ICQ5
+LDQxOC43MikgVGogVCoKKFJlbWl0IHRvOiBJQkFOIEdCMzMgQlVLQiAyMDIwIDE1NTUgNTU1NSA5
+MCkgVGogVCoKRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8IC9UeXBlIC9Gb250IC9TdWJ0
+eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYSA+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAw
+MDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAw
+MDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAwMDAwIG4gCjAwMDAwMDA1OTkgMDAwMDAgbiAK
+dHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+CnN0YXJ0eHJlZgo2NjkKJSVFT0YK
+
+--===============8195750985402639354==--

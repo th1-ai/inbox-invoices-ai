@@ -1,0 +1,45 @@
+From: Northside Elevator Service <invoices@northsideelevator.example.com>
+To: info@example.com
+Subject: Invoice INV-2026-0412 (PO NE-3321)
+Date: Wed, 03 Jun 2026 11:00:00 +0000
+Message-ID: <05-elevator-einvoice@mail.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7901823708072093388=="
+
+--===============7901823708072093388==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Our e-invoice for the quarterly elevator service is attached (PO NE-3321).
+
+Northside Elevator Service
+
+--===============7901823708072093388==
+Content-Type: application/xml
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-2026-0412.xml"
+MIME-Version: 1.0
+
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPEludm9pY2UgeG1sbnM9InVy
+bjpvYXNpczpuYW1lczpzcGVjaWZpY2F0aW9uOnVibDpzY2hlbWE6eHNkOkludm9pY2UtMiIKICAg
+ICAgICAgeG1sbnM6Y2FjPSJ1cm46b2FzaXM6bmFtZXM6c3BlY2lmaWNhdGlvbjp1Ymw6c2NoZW1h
+OnhzZDpDb21tb25BZ2dyZWdhdGVDb21wb25lbnRzLTIiCiAgICAgICAgIHhtbG5zOmNiYz0idXJu
+Om9hc2lzOm5hbWVzOnNwZWNpZmljYXRpb246dWJsOnNjaGVtYTp4c2Q6Q29tbW9uQmFzaWNDb21w
+b25lbnRzLTIiPgogIDxjYmM6SUQ+SU5WLTIwMjYtMDQxMjwvY2JjOklEPgogIDxjYmM6SXNzdWVE
+YXRlPjIwMjYtMDYtMDE8L2NiYzpJc3N1ZURhdGU+CiAgPGNiYzpEdWVEYXRlPjIwMjYtMDYtMjA8
+L2NiYzpEdWVEYXRlPgogIDxjYmM6RG9jdW1lbnRDdXJyZW5jeUNvZGU+VVNEPC9jYmM6RG9jdW1l
+bnRDdXJyZW5jeUNvZGU+CiAgPGNhYzpPcmRlclJlZmVyZW5jZT48Y2JjOklEPk5FLTMzMjE8L2Ni
+YzpJRD48L2NhYzpPcmRlclJlZmVyZW5jZT4KICA8Y2FjOkFjY291bnRpbmdTdXBwbGllclBhcnR5
+PjxjYWM6UGFydHk+CiAgICA8Y2FjOlBhcnR5TmFtZT48Y2JjOk5hbWU+Tm9ydGhzaWRlIEVsZXZh
+dG9yIFNlcnZpY2U8L2NiYzpOYW1lPjwvY2FjOlBhcnR5TmFtZT4KICAgIDxjYWM6UGFydHlUYXhT
+Y2hlbWU+PGNiYzpDb21wYW55SUQ+NDUtNjc4OTAxMjwvY2JjOkNvbXBhbnlJRD48L2NhYzpQYXJ0
+eVRheFNjaGVtZT4KICA8L2NhYzpQYXJ0eT48L2NhYzpBY2NvdW50aW5nU3VwcGxpZXJQYXJ0eT4K
+ICA8Y2FjOlBheW1lbnRNZWFucz48Y2FjOlBheWVlRmluYW5jaWFsQWNjb3VudD48Y2JjOklEPkdC
+MTUgTUlETCA0MDA1IDE1MTIgMzQ1NiA3OTwvY2JjOklEPgogIDwvY2FjOlBheWVlRmluYW5jaWFs
+QWNjb3VudD48L2NhYzpQYXltZW50TWVhbnM+CiAgPGNhYzpMZWdhbE1vbmV0YXJ5VG90YWw+PGNi
+YzpQYXlhYmxlQW1vdW50IGN1cnJlbmN5SUQ9IlVTRCI+NTA0MC4wMDwvY2JjOlBheWFibGVBbW91
+bnQ+CiAgPC9jYWM6TGVnYWxNb25ldGFyeVRvdGFsPgo8L0ludm9pY2U+Cg==
+
+--===============7901823708072093388==--

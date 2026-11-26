@@ -1,0 +1,77 @@
+# ---------------------------------------------------------------------------
+# agent.yaml - Inbox Invoices AI's own knobs. `make setup` copies this file to
+# config/agent.yaml; edit that copy. This example stays as a clean reference.
+#
+# The agent finds supplier bills in your mailboxes, reads them, checks for
+# duplicates and fraud signals, codes them and forwards them to your accounts
+# mailbox. It never pays, approves or changes a bill and never writes to a
+# supplier.
+# ---------------------------------------------------------------------------
+
+# The systems this agent reads from. Used to label sample data honestly.
+systems_used: [email]
+
+# --- Where the work comes from -------------------------------------------
+intake:
+  mode: auto             # auto | handoff | imap
+  gate_confidence: 0.80  # imap mode: the gate must be at least this sure the email is a bill
+
+# The shared folder of the Inbox Engine pack (the router writes it).
+handoff:
+  dir: ../inbox-handoff  # relative paths resolve from the repo root
+  router_stale_minutes: 15
+  agent_stale_minutes: 60
+  claim_timeout_minutes: 30
+  ttl_hours: 4
+  max_hops: 2
+  retention_days: 30
+
+# Mailboxes this agent reads in imap mode. Credentials come from .env:
+# <env_prefix>EMAIL_ADDRESS, <env_prefix>EMAIL_PASSWORD, <env_prefix>IMAP_HOST ...
+# An empty env_prefix uses the plain EMAIL_* variables.
+mailboxes:
+  - name: reservations
+    address: reservations@example.com
+    env_prefix: ""
+  - name: info
+    address: info@example.com
+    env_prefix: "INFO_"
+
+# --- What the agent does with a bill -------------------------------------
+invoices:
+  accounts_mailbox: accounts@example.com  # your own accounts address: the ONLY place a bill is forwarded
+  cc_approver: false          # also cc the supplier's approver_email (from knowledge/suppliers.csv)
+  urgent_within_days: 3       # due within this many days (or overdue) = [URGENT]
+  po_check: true              # flag a bill that does not match its purchase order
+  po_file: data/imports/pos.csv   # columns: po_ref, supplier, amount, received
+  po_tolerance_pct: 2         # a PO flag needs BOTH: more than this percent ...
+  po_tolerance_amount: 100    # ... and more than this amount in hotel.currency
+  register: true              # append a line to data/exports/bills-register.csv when a bill is forwarded
+  invoice_words:              # an email with a PDF or XML attachment and one of these words may be a bill
+    - invoice
+    - bill
+    - statement
+    - credit note
+    - credit memo
+    - overdue
+    - past due
+    - payment reminder
+    - amount due
+    - remittance
+    - factura
+    - facture
+    - rechnung
+
+# --- How much the agent may do alone -------------------------------------
+# The forward goes to your OWN accounts mailbox, so it is the one action that
+# may be set to `send` after go-live. Every other outbound action is locked to
+# draft and the agent refuses to start if you change that.
+autonomy:
+  forward_bill: draft    # draft | send. Fraud, unknown supplier and unreadable bills never send.
+
+# --- When it runs ----------------------------------------------------------
+# `make schedule ARGS="--all"` prints one snippet per job below.
+schedule:
+  main:
+    command: tools/run.py --once
+    cadence: every-10-min
